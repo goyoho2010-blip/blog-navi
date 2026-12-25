@@ -1,0 +1,5 @@
+# 보안: 비밀값·학생 데이터·바이트코드를 저장소에 올리지 않는다
+.streamlit/secrets.toml
+data/
+__pycache__/
+*.pyc
